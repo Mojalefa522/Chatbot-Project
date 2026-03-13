@@ -16,32 +16,28 @@ class Program
         }
 
         Console.ForegroundColor = ConsoleColor.Cyan;
-        Console.WriteLine("=================================");
-        Console.WriteLine("  CYBERSECURITY AWARENESS BOT");
-        Console.WriteLine("=================================");
-        Console.WriteLine("        _________");
-        Console.WriteLine("       /         \\");
-        Console.WriteLine("      /           \\");
-        Console.WriteLine("     |             |");
-        Console.WriteLine("     |             |");
-        Console.WriteLine("     |_____________|");
-        Console.WriteLine("     |  _________  |");
-        Console.WriteLine("     | |  _____  | |");
-        Console.WriteLine("     | | |     | | |");
-        Console.WriteLine("     | | |_____| | |");
-        Console.WriteLine("     | |_________| |");
-        Console.WriteLine("     |             |");
-        Console.WriteLine("     |_____________|");
+        Console.WriteLine("==========================================================");
+        Console.WriteLine("$$\\      $$\\  $$$$$$\\   $$$$$$\\   $$$$$$\\  $$$$$$$\\");
+        Console.WriteLine("$$$\\    $$$ |$$  __$$\\ $$  __$$\\ $$  __$$\\ $$  __$$\\");
+        Console.WriteLine("$$$$\\  $$$$ |$$ /  \\__|$$ /  \\__|$$ /  \\__|$$ |  $$ |");
+        Console.WriteLine("$$\\$$\\$$ $$ |$$ |      \\$$$$$$\\  $$ |      $$$$$$$\\ |");
+        Console.WriteLine("$$ \\$$$  $$ |$$ |       \\____$$\\ $$ |      $$  __$$\\");
+        Console.WriteLine("$$ |\\$  /$$ |$$ |  $$\\ $$\\   $$ |$$ |  $$\\ $$ |  $$ |");
+        Console.WriteLine("$$ | \\_/ $$ |\\$$$$$$  |\\$$$$$$  |\\$$$$$$  |$$$$$$$  |");
+        Console.WriteLine("\\__|     \\__| \\______/  \\______/  \\______/ \\_______/");
+        Console.WriteLine("==========================================================");
         Console.ResetColor();
 
-
+        Console.ForegroundColor = ConsoleColor.Yellow;
         Console.Write("Manta:What is yout name?:"+ " ");
         string name = Console.ReadLine();
         name = char.ToUpper(name[0]) + name.Substring(1);
         Console.WriteLine();
+        Console.ResetColor();
 
-        Console.WriteLine($"Manta:Welcome {name}! I am Manta,your Cybersecurity Awareness Bot");
-        Console.WriteLine("You can ask me aboout passwords , phishing or safe browsing");
+        Console.WriteLine($"Manta:Welcome {name}! I am Manta,your Cybersecurity Awareness ChatBot...");
+        Console.ForegroundColor = ConsoleColor.Yellow;
+        Console.ResetColor();
 
         ChatManta bot = new ChatManta();
         bot.Start();
